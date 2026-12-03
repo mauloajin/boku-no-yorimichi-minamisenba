@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "Boku no yorimichi｜心斎橋 ダイニングバー",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-05:00, 17:00-24:00",
+      "月曜日の営業時間": "00:00-05:00, 17:00-24:00",
+      "火曜日の営業時間": "00:00-05:00",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "17:00-24:00",
+      "金曜日の営業時間": "00:00-05:00, 17:00-24:00",
+      "土曜日の営業時間": "00:00-05:00, 17:00-24:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=12637576827357973070"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=12637576827357973070",
+    "https://tabelog.com/osaka/A2701/A270201/27158101/",
+    "https://nga-osaka.com/store/osaka-065/",
+    "https://osaka-maedaya.com/jazz-berry/",
+    "https://www.instagram.com/bokuno_yorimichi/"
+  ],
+  "photoSource": {
+    "folder": "1YdPSnW8tu-t5KP9ps-hV6oV3HNactPJG",
+    "hero": {
+      "driveId": "1oLFZMEQoxjfHFxW09yS1j6suZY6gWkLr",
+      "title": "640x640_rect_f5c531bb4cec925464017b1c1a1e5ef7.jpg",
+      "width": 640,
+      "height": 359
+    },
+    "detail": {
+      "driveId": "1AVOTMvnh8EW3DQzQIFv7wmRpBidU3tjG",
+      "title": "640x640_rect_ed4ca35ba9c57b8ffe18b27b28855887.jpg",
+      "width": 640,
+      "height": 359
+    }
+  },
+  "omissions": [
+    "約30種焼酎は提供投稿と開店記事のみ、店舗管理ページで未確認のため数値掲載しない。Google正式名は親が確認。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
